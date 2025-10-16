@@ -1,0 +1,51 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    setlocale(0, "");
+    int n;
+    cout << "Введите число: ";
+    cin >> n;
+
+    if (n < 0) {
+        cout << "Ошибка! Число меньше 0." << endl;
+    }
+    else if (n > 100) {
+        cout << "Ошибка! Число больше 100." << endl;
+    }
+    else {
+        // теперь 0 ≤ n ≤ 100
+        if (n <= 10) {
+            cout << "Цифра в диапазоне: 0 - 10" << endl;
+        }
+        else if (n <= 20) {
+            cout << "Цифра в диапазоне: 11 - 20" << endl;
+        }
+        else if (n <= 30) {
+            cout << "Цифра в диапазоне: 21 - 30" << endl;
+        }
+        else if (n <= 40) {
+            cout << "Цифра в диапазоне: 31 - 40" << endl;
+        }
+        else if (n <= 50) {
+            cout << "Цифра в диапазоне: 41 - 50" << endl;
+        }
+        else if (n <= 60) {
+            cout << "Цифра в диапазоне: 51 - 60" << endl;
+        }
+        else if (n <= 70) {
+            cout << "Цифра в диапазоне: 61 - 70" << endl;
+        }
+        else if (n <= 80) {
+            cout << "Цифра в диапазоне: 71 - 80" << endl;
+        }
+        else if (n <= 90) {
+            cout << "Цифра в диапазоне: 81 - 90" << endl;
+        }
+        else {  // n <= 100
+            cout << "Цифра в диапазоне: 91 - 100" << endl;
+        }
+    }
+
+    return 0;
+}
